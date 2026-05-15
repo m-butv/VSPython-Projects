@@ -11,3 +11,4 @@ while sumcon < limit:
     num += 1
     sumcon += num
 print(sumstring + f"{num} = {sumcon}")
+# BOOSH
